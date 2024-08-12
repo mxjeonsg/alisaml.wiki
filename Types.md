@@ -32,7 +32,7 @@ Implementation:
 * `typedef unsigned char uchar;`
 
 This types are 8-bit (1 byte) unsigned integers. This usually are used in strings, I use `u8*` for strings allocated
-with `[malloc(3)](https://man7.org/linux/man-pages/man3/malloc.3.html)` or `[allocateString(...)](https://github.com/mxjeonsg/alisaml/blob/main/include-internal/alisaml.h#L156)` and `i8*` for constant strings. (`const i8* str = ...;`)
+with [malloc(3)](https://man7.org/linux/man-pages/man3/malloc.3.html) or [allocateString(...)](https://github.com/mxjeonsg/alisaml/blob/main/include-internal/alisaml.h#L156) and `i8*` for constant strings. (`const i8* str = ...;`)
 
 
 ### ||| Types `i8` and `ichar` |||
